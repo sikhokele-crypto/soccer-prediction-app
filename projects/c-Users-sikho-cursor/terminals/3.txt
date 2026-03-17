@@ -3,5 +3,24 @@ pid: 8188
 cwd: |
   C:\Users\sikho\.cursor
 active_command: git add .
+last_command: git push origin main
+last_exit_code: 1
 ---
+PS C:\Users\sikho\.cursor> git add .                           
+warning: in the working copy of 'projects/c-Users-sikho-cursor/agent-transcripts/1ca1b593-9748-4dd7-86da-e9222e52fea9/1ca1b593-9748-4dd7-86da-e9222e52fea9.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'skills-cursor/.cursor-managed-skills-manifest.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'projects/c-Users-sikho-cursor/terminals/1.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'projects/c-Users-sikho-cursor/terminals/3.txt', LF will be replaced by CRLF the next time Git touches it
+PS C:\Users\sikho\.cursor> git commit -m "initial soccer prediction dashboard"
+[main 9c5e4fd] initial soccer prediction dashboard
+ 6 files changed, 566 insertions(+), 93 deletions(-)
+ create mode 100644 projects/c-Users-sikho-cursor/terminals/1.txt
+ delete mode 100644 projects/c-Users-sikho-cursor/terminals/196443.txt
+ create mode 100644 projects/c-Users-sikho-cursor/terminals/3.txt
+ delete mode 100644 projects/c-Users-sikho-cursor/terminals/597748.txt
+ delete mode 100644 projects/c-Users-sikho-cursor/terminals/749697.txt
+ delete mode 100644 projects/c-Users-sikho-cursor/terminals/868222.txt
+PS C:\Users\sikho\.cursor> git push origin main
+remote: Repository not found.
+fatal: repository 'https://github.com/sikholele-crypto/ai-prompt-polisher.git/' not found
 PS C:\Users\sikho\.cursor> git add .
