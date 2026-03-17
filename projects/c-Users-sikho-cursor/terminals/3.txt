@@ -1,0 +1,7 @@
+---
+pid: 8188
+cwd: |
+  C:\Users\sikho\.cursor
+active_command: git add .
+---
+PS C:\Users\sikho\.cursor> git add .

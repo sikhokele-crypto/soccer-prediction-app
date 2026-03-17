@@ -1,0 +1,559 @@
+---
+pid: 27728
+cwd: |
+  C:\Users\sikho\.cursor\my-ai-app
+last_command: git push origin main
+last_exit_code: 0
+---
+PS C:\Users\sikho\.cursor> git remote remove origin
+PS C:\Users\sikho\.cursor> git remote add origin https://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@github.com/sikholele-crypto/ai-prompt-polisher.git
+PS C:\Users\sikho\.cursor> git push -u origin main
+remote: Repository not found.
+fatal: repository 'https://github.com/sikholele-crypto/ai-prompt-polisher.git/' not found
+PS C:\Users\sikho\.cursor> cd my-ai-app
+PS C:\Users\sikho\.cursor\my-ai-app> git remote remove origin
+PS C:\Users\sikho\.cursor\my-ai-app> git remote add origin https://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@github.com/sikholele-crypto/ai-prompt-polisher.git
+PS C:\Users\sikho\.cursor\my-ai-app> git push -u origin main
+remote: Repository not found.
+fatal: repository 'https://github.com/sikholele-crypto/ai-prompt-polisher.git/' not found
+PS C:\Users\sikho\.cursor\my-ai-app> git remote remove origin
+PS C:\Users\sikho\.cursor\my-ai-app> git remote add origin https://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@github.com/sikholele-crypto/ai-prompt-polisher.git
+PS C:\Users\sikho\.cursor\my-ai-app> git push -u origin main
+remote: Repository not found.
+fatal: repository 'https://github.com/sikholele-crypto/ai-prompt-polisher.git/' not found
+PS C:\Users\sikho\.cursor\my-ai-app> cd my-ai-app
+cd : Cannot find path 'C:\Users\sikho\.cursor\my-ai-app\my-ai-app' because it does not exist.
+At line:1 char:1
++ cd my-ai-app
++ ~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\sikho\...i-app\my-ai-app:String) [Set-Location  
+   ], ItemNotFoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.SetLocationCommand
+ 
+PS C:\Users\sikho\.cursor\my-ai-app> git remote set-url origin https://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@github.com/sikholele-crypto/ai-prompt-polisher.git
+PS C:\Users\sikho\.cursor\my-ai-app> git push -u origin main
+remote: Repository not found.
+fatal: repository 'https://github.com/sikholele-crypto/ai-prompt-polisher.git/' not found
+PS C:\Users\sikho\.cursor\my-ai-app> git init
+Initialized empty Git repository in C:/Users/sikho/.cursor/my-ai-app/.git/
+PS C:\Users\sikho\.cursor\my-ai-app> git add .
+warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it   
+warning: in the working copy of 'app/api/polish/route.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/globals.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/layout.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'app/page.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'eslint.config.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'next.config.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'package-lock.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'package.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'postcss.config.mjs', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tsconfig.json', LF will be replaced by CRLF the next time Git touches it
+PS C:\Users\sikho\.cursor\my-ai-app> git commit -m "Final push attempt"
+[master (root-commit) ad832a6] Final push attempt
+ 18 files changed, 7536 insertions(+)
+ create mode 100644 .gitignore
+ create mode 100644 README.md
+ create mode 100644 app/api/polish/route.ts
+ create mode 100644 app/favicon.ico
+ create mode 100644 app/globals.css
+ create mode 100644 app/layout.tsx
+ create mode 100644 app/page.tsx
+ create mode 100644 eslint.config.mjs
+ create mode 100644 next.config.ts
+ create mode 100644 package-lock.json
+ create mode 100644 package.json
+ create mode 100644 postcss.config.mjs
+ create mode 100644 public/file.svg
+ create mode 100644 public/globe.svg
+ create mode 100644 public/next.svg
+ create mode 100644 public/vercel.svg
+ create mode 100644 public/window.svg
+ create mode 100644 tsconfig.json
+PS C:\Users\sikho\.cursor\my-ai-app> git remote add origin https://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@github.com/sikholele-crypto/ai-prompt-polisher.git
+PS C:\Users\sikho\.cursor\my-ai-app> git push -u origin master
+remote: Repository not found.
+fatal: repository 'https://github.com/sikholele-crypto/ai-prompt-polisher.git/' not found
+PS C:\Users\sikho\.cursor\my-ai-app> git remote remove origin
+PS C:\Users\sikho\.cursor\my-ai-app> git remote add origin https://github.com/sikholele-crypto/ai-prompt-polisher.git
+PS C:\Users\sikho\.cursor\my-ai-app> git push -u origin main
+error: src refspec main does not match any
+error: failed to push some refs to 'https://github.com/sikholele-crypto/ai-prompt-polisher.git'
+PS C:\Users\sikho\.cursor\my-ai-app> git add .
+PS C:\Users\sikho\.cursor\my-ai-app> git commit -m "Final version"
+On branch master
+nothing to commit, working tree clean
+PS C:\Users\sikho\.cursor\my-ai-app> git push -u origin master
+info: please complete authentication in your browser...
+remote: Repository not found.
+fatal: repository 'https://github.com/sikholele-crypto/ai-prompt-polisher.git/' not found
+PS C:\Users\sikho\.cursor\my-ai-app> git remote set-url origin https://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@github.com/sikholele-crypto/polisher.git
+PS C:\Users\sikho\.cursor\my-ai-app> git push -u origin master
+remote: Repository not found.
+fatal: repository 'https://github.com/sikholele-crypto/polisher.git/' not found
+PS C:\Users\sikho\.cursor\my-ai-app> git remote set-url origin https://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@github.com/sikholele-crypto/ai-prompt-polisher.git
+PS C:\Users\sikho\.cursor\my-ai-app> git push -u origin master
+remote: Repository not found.
+fatal: repository 'https://github.com/sikholele-crypto/ai-prompt-polisher.git/' not found
+PS C:\Users\sikho\.cursor\my-ai-app> 
+PS C:\Users\sikho\.cursor\my-ai-app> git init
+Reinitialized existing Git repository in C:/Users/sikho/.cursor/my-ai-app/.git/
+PS C:\Users\sikho\.cursor\my-ai-app> git add README.md
+PS C:\Users\sikho\.cursor\my-ai-app> git commit -m "first commit"
+On branch master
+nothing to commit, working tree clean
+PS C:\Users\sikho\.cursor\my-ai-app> git branch -M main
+PS C:\Users\sikho\.cursor\my-ai-app> git remote add origin https://github.com/sikhokele-crypto/ai-polisher.git
+error: remote origin already exists.
+PS C:\Users\sikho\.cursor\my-ai-app> git remote remove origin
+PS C:\Users\sikho\.cursor\my-ai-app> git remote add origin https://github.com/sikholele-crypto/ai-polisher.git
+PS C:\Users\sikho\.cursor\my-ai-app> git push -u origin main
+info: please complete authentication in your browser...
+remote: Repository not found.
+fatal: repository 'https://github.com/sikholele-crypto/ai-polisher.git/' not found
+PS C:\Users\sikho\.cursor\my-ai-app> git remote add origin https://github.com/sikhokele-crypto/ai-polisher.git
+error: remote origin already exists.
+PS C:\Users\sikho\.cursor\my-ai-app> git remote remove origin
+PS C:\Users\sikho\.cursor\my-ai-app> git remote add origin https://github.com/sikhokele-crypto/ai-polisher.git
+PS C:\Users\sikho\.cursor\my-ai-app> git push -u origin main
+info: please complete authentication in your browser...
+Enumerating objects: 24, done.
+Counting objects: 100% (24/24), done.
+Delta compression using up to 2 threads
+Compressing objects: 100% (22/22), done.
+Writing objects: 100% (24/24), 68.28 KiB | 1.37 MiB/s, done.
+Total 24 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/sikhokele-crypto/ai-polisher.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+PS C:\Users\sikho\.cursor\my-ai-app> git add .
+warning: in the working copy of 'next.config.ts', LF will be replaced by CRLF the next time Git touches it
+PS C:\Users\sikho\.cursor\my-ai-app> git commit -m "ignore build errors"
+[main 54a9b4b] ignore build errors
+ 1 file changed, 9 insertions(+), 2 deletions(-)
+PS C:\Users\sikho\.cursor\my-ai-app> git push origin master
+error: src refspec master does not match any
+error: failed to push some refs to 'https://github.com/sikhokele-crypto/ai-polisher.git'
+PS C:\Users\sikho\.cursor\my-ai-app> git remote set-url origin https://github.com/sikholele-crypto/ai-polisher.git
+PS C:\Users\sikho\.cursor\my-ai-app> git add .
+PS C:\Users\sikho\.cursor\my-ai-app> git commit -m "final fix"
+On branch main
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean
+PS C:\Users\sikho\.cursor\my-ai-app> git push origin main
+remote: Repository not found.
+fatal: repository 'https://github.com/sikholele-crypto/ai-polisher.git/' not found
+PS C:\Users\sikho\.cursor\my-ai-app> git add .
+PS C:\Users\sikho\.cursor\my-ai-app> git commit -m "fix typo"
+On branch main
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean
+PS C:\Users\sikho\.cursor\my-ai-app> git push origin main
+remote: Repository not found.
+fatal: repository 'https://github.com/sikholele-crypto/ai-polisher.git/' not found
+PS C:\Users\sikho\.cursor\my-ai-app> git remote remove origin
+PS C:\Users\sikho\.cursor\my-ai-app> git remote add origin https://github.com/sikholele-crypto/ai-polisher.git
+PS C:\Users\sikho\.cursor\my-ai-app> git push -u origin main
+remote: Repository not found.
+fatal: repository 'https://github.com/sikholele-crypto/ai-polisher.git/' not found
+PS C:\Users\sikho\.cursor\my-ai-app> git remote remove origin
+PS C:\Users\sikho\.cursor\my-ai-app> git remote add origin https://github.com/sikholele-crypto/ai-polisher
+PS C:\Users\sikho\.cursor\my-ai-app> git push -u origin main
+remote: Repository not found.
+fatal: repository 'https://github.com/sikholele-crypto/ai-polisher/' not found
+PS C:\Users\sikho\.cursor\my-ai-app> git push https://github.com/sikholele-crypto/ai-polisher.git main
+remote: Repository not found.
+fatal: repository 'https://github.com/sikholele-crypto/ai-polisher.git/' not found
+PS C:\Users\sikho\.cursor\my-ai-app> git remote add origin https://github.com/sikhokele-crypto/ai-polisher.git
+error: remote origin already exists.
+PS C:\Users\sikho\.cursor\my-ai-app> git remote remove origin
+PS C:\Users\sikho\.cursor\my-ai-app> git remote add origin https://github.com/sikhokele-crypto/ai-polisher.git
+PS C:\Users\sikho\.cursor\my-ai-app> git push -u origin main
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 2 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 463 bytes | 463.00 KiB/s, done.
+Total 3 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/sikhokele-crypto/ai-polisher.git
+   ad832a6..54a9b4b  main -> main
+branch 'main' set up to track 'origin/main'.
+PS C:\Users\sikho\.cursor\my-ai-app> git add .
+warning: in the working copy of 'app/api/polish/route.t', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'next.config.t', LF will be replaced by CRLF the next time Git touches it
+PS C:\Users\sikho\.cursor\my-ai-app> git commit -m "fix config typo"
+[main dc61747] fix config typo
+ 2 files changed, 1 insertion(+), 1 deletion(-)
+ rename app/api/polish/{route.ts => route.t} (100%)
+ rename next.config.ts => next.config.t (92%)
+PS C:\Users\sikho\.cursor\my-ai-app> git push origin main.
+fatal: invalid refspec 'main.'
+PS C:\Users\sikho\.cursor\my-ai-app> git add .
+warning: in the working copy of 'app/api/polish/route.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'next.config.ts', LF will be replaced by CRLF the next time Git touches it
+PS C:\Users\sikho\.cursor\my-ai-app> git commit -m "fix file extensions"
+[main 12a5344] fix file extensions
+ 2 files changed, 1 insertion(+), 1 deletion(-)
+ rename app/api/polish/{route.t => route.ts} (100%)
+ rename next.config.t => next.config.ts (91%)
+PS C:\Users\sikho\.cursor\my-ai-app> git push origin main
+Enumerating objects: 14, done.
+Counting objects: 100% (14/14), done.
+Delta compression using up to 2 threads
+Compressing objects: 100% (7/7), done.
+Writing objects: 100% (9/9), 752 bytes | 250.00 KiB/s, done.
+Total 9 (delta 5), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (5/5), completed with 3 local objects.
+To https://github.com/sikhokele-crypto/ai-polisher.git
+   54a9b4b..12a5344  main -> main
+PS C:\Users\sikho\.cursor\my-ai-app> git add .
+warning: in the working copy of 'next.config.ts', LF will be replaced by CRLF the next time Git touches it
+PS C:\Users\sikho\.cursor\my-ai-app> git commit -m "final typo fix"
+[main a122029] final typo fix
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+PS C:\Users\sikho\.cursor\my-ai-app> git push origin main
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 2 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 299 bytes | 74.00 KiB/s, done.
+Total 3 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (2/2), completed with 2 local objects.
+To https://github.com/sikhokele-crypto/ai-polisher.git
+   12a5344..a122029  main -> main
+PS C:\Users\sikho\.cursor\my-ai-app> git add .
+warning: in the working copy of 'app/page.tsx', LF will be replaced by CRLF the next time Git touches it
+PS C:\Users\sikho\.cursor\my-ai-app> git commit -m "added history feature"
+[main fcd0d94] added history feature
+ 1 file changed, 20 insertions(+), 2 deletions(-)
+PS C:\Users\sikho\.cursor\my-ai-app> git push origin main
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 2 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 827 bytes | 206.00 KiB/s, done.
+Total 4 (delta 3), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (3/3), completed with 3 local objects.
+To https://github.com/sikhokele-crypto/ai-polisher.git
+   a122029..fcd0d94  main -> main
+PS C:\Users\sikho\.cursor\my-ai-app> git checkout app/page.tsx
+Updated 1 path from the index
+PS C:\Users\sikho\.cursor\my-ai-app> 
+PS C:\Users\sikho\.cursor\my-ai-app>  
+PS C:\Users\sikho\.cursor\my-ai-app> git checkout app/page.tsx
+Updated 0 paths from the index
+PS C:\Users\sikho\.cursor\my-ai-app> git push origin main
+Everything up-to-date
+PS C:\Users\sikho\.cursor\my-ai-app> git add .
+warning: in the working copy of 'app/page.tsx', LF will be replaced by CRLF the next time Git touches it
+PS C:\Users\sikho\.cursor\my-ai-app> git commit -m "final history feature fix"
+[main 0fde9ac] final history feature fix
+ 1 file changed, 85 insertions(+), 591 deletions(-)
+PS C:\Users\sikho\.cursor\my-ai-app> git push origin main
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 2 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 1.52 KiB | 517.00 KiB/s, done.
+Total 4 (delta 3), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (3/3), completed with 3 local objects.
+To https://github.com/sikhokele-crypto/ai-polisher.git
+   fcd0d94..0fde9ac  main -> main
+PS C:\Users\sikho\.cursor\my-ai-app> git add .
+PS C:\Users\sikho\.cursor\my-ai-app> git commit -m "restore stable working version"
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+PS C:\Users\sikho\.cursor\my-ai-app> git push origin main
+Everything up-to-date
+PS C:\Users\sikho\.cursor\my-ai-app> git add .
+PS C:\Users\sikho\.cursor\my-ai-app> git commit -m "restoring stable version"
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+PS C:\Users\sikho\.cursor\my-ai-app> git push origin main
+Everything up-to-date
+PS C:\Users\sikho\.cursor\my-ai-app> git checkout HEAD app/page.tsx
+Updated 0 paths from cc163db
+PS C:\Users\sikho\.cursor\my-ai-app> git push origin main
+Everything up-to-date
+PS C:\Users\sikho\.cursor\my-ai-app> git add .
+PS C:\Users\sikho\.cursor\my-ai-app> git commit -m "forced restore of working version"
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+PS C:\Users\sikho\.cursor\my-ai-app> git push origin main --force
+Everything up-to-date
+PS C:\Users\sikho\.cursor\my-ai-app> git add .
+PS C:\Users\sikho\.cursor\my-ai-app> git commit -m "resetting page to working version"
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+PS C:\Users\sikho\.cursor\my-ai-app> git push origin main
+Everything up-to-date
+PS C:\Users\sikho\.cursor\my-ai-app> git add .         
+warning: in the working copy of 'app/api/polish/route.ts', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'next.config.ts', LF will be replaced by CRLF the next time Git touches it
+PS C:\Users\sikho\.cursor\my-ai-app> git commit -m "manual restore to stable version"
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+PS C:\Users\sikho\.cursor\my-ai-app> git push origin main
+Everything up-to-date
+PS C:\Users\sikho\.cursor\my-ai-app> git add .
+warning: in the working copy of 'app/page.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'next.config.ts', LF will be replaced by CRLF the next time Git touches it
+PS C:\Users\sikho\.cursor\my-ai-app> git commit -m "fixing config and restoring page"
+[main 77cb5b6] fixing config and restoring page
+ 1 file changed, 6 insertions(+), 9 deletions(-)
+PS C:\Users\sikho\.cursor\my-ai-app> git push origin main
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 2 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 410 bytes | 82.00 KiB/s, done.
+Total 3 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/sikhokele-crypto/ai-polisher.git
+   0fde9ac..77cb5b6  main -> main
+PS C:\Users\sikho\.cursor\my-ai-app> git add .
+warning: in the working copy of 'app/page.tsx', LF will be replaced by CRLF the next time Git touches it
+PS C:\Users\sikho\.cursor\my-ai-app> git commit -m "fix history and code layout"
+[main 160c9c9] fix history and code layout
+ 1 file changed, 225 insertions(+), 82 deletions(-)
+PS C:\Users\sikho\.cursor\my-ai-app> git push origin main
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 2 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 3.30 KiB | 482.00 KiB/s, done.
+Total 4 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (2/2), completed with 2 local objects.
+To https://github.com/sikhokele-crypto/ai-polisher.git
+   77cb5b6..160c9c9  main -> main
+PS C:\Users\sikho\.cursor\my-ai-app> git add .
+warning: in the working copy of 'app/page.tsx', LF will be replaced by CRLF the next time Git touches it
+PS C:\Users\sikho\.cursor\my-ai-app> git commit -m "completed history toggle feature"
+[main f430327] completed history toggle feature
+ 1 file changed, 67 insertions(+), 239 deletions(-)
+PS C:\Users\sikho\.cursor\my-ai-app> git push origin main
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 2 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 1.49 KiB | 763.00 KiB/s, done.
+Total 4 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (2/2), completed with 2 local objects.
+To https://github.com/sikhokele-crypto/ai-polisher.git
+   160c9c9..f430327  main -> main
+PS C:\Users\sikho\.cursor\my-ai-app> git add .
+warning: in the working copy of 'app/page.tsx', LF will be replaced by CRLF the next time Git touches it
+PS C:\Users\sikho\.cursor\my-ai-app> git commit -m "added history toggle and fixed formatting"
+[main bac36a6] added history toggle and fixed formatting
+ 1 file changed, 58 insertions(+), 37 deletions(-)
+PS C:\Users\sikho\.cursor\my-ai-app> git push origin main
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 2 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 1.38 KiB | 235.00 KiB/s, done.
+Total 4 (delta 3), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (3/3), completed with 3 local objects.
+To https://github.com/sikhokele-crypto/ai-polisher.git
+   f430327..bac36a6  main -> main
+PS C:\Users\sikho\.cursor\my-ai-app> git add .
+warning: in the working copy of 'app/page.tsx', LF will be replaced by CRLF the next time Git touches it
+PS C:\Users\sikho\.cursor\my-ai-app> git commit -m "returning to stable version - moving to next project"
+[main 4eb0814] returning to stable version - moving to next project
+ 1 file changed, 6 insertions(+), 55 deletions(-)
+PS C:\Users\sikho\.cursor\my-ai-app> git push origin main
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 2 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 496 bytes | 99.00 KiB/s, done.
+Total 4 (delta 3), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (3/3), completed with 3 local objects.
+To https://github.com/sikhokele-crypto/ai-polisher.git
+   bac36a6..4eb0814  main -> main
+PS C:\Users\sikho\.cursor\my-ai-app> git add .
+PS C:\Users\sikho\.cursor\my-ai-app> git commit -m "restoring confirmed working history version"
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+PS C:\Users\sikho\.cursor\my-ai-app> git push origin main
+Everything up-to-date
+PS C:\Users\sikho\.cursor\my-ai-app> git add .
+warning: in the working copy of 'app/page.tsx', LF will be replaced by CRLF the next time Git touches it
+PS C:\Users\sikho\.cursor\my-ai-app> git commit -m "restoring confirmed working history version"
+[main 9f56f34] restoring confirmed working history version
+ 1 file changed, 37 insertions(+), 6 deletions(-)
+PS C:\Users\sikho\.cursor\my-ai-app> git push origin main
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 2 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 983 bytes | 491.00 KiB/s, done.
+Total 4 (delta 3), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (3/3), completed with 3 local objects.
+To https://github.com/sikhokele-crypto/ai-polisher.git
+   4eb0814..9f56f34  main -> main
+PS C:\Users\sikho\.cursor\my-ai-app> git add .
+warning: in the working copy of 'app/page.tsx', LF will be replaced by CRLF the next time Git touches it
+PS C:\Users\sikho\.cursor\my-ai-app> git commit -m "restoring confirmed working history version"
+[main f928bb6] restoring confirmed working history version
+ 1 file changed, 26 insertions(+), 94 deletions(-)
+PS C:\Users\sikho\.cursor\my-ai-app> git push origin main
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 2 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 589 bytes | 117.00 KiB/s, done.
+Total 4 (delta 3), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (3/3), completed with 3 local objects.
+To https://github.com/sikhokele-crypto/ai-polisher.git
+   9f56f34..f928bb6  main -> main
+PS C:\Users\sikho\.cursor\my-ai-app> git add .
+warning: in the working copy of 'app/page.tsx', LF will be replaced by CRLF the next time Git touches it
+PS C:\Users\sikho\.cursor\my-ai-app> git commit -m "revived history with show/hide button"
+[main 70b2fef] revived history with show/hide button
+ 1 file changed, 109 insertions(+), 26 deletions(-)
+PS C:\Users\sikho\.cursor\my-ai-app> git push origin main
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 2 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 1.78 KiB | 1.78 MiB/s, done.
+Total 4 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (2/2), completed with 2 local objects.
+To https://github.com/sikhokele-crypto/ai-polisher.git
+   f928bb6..70b2fef  main -> main
+PS C:\Users\sikho\.cursor\my-ai-app> git add .
+warning: in the working copy of 'app/page.tsx', LF will be replaced by CRLF the next time Git touches it
+PS C:\Users\sikho\.cursor\my-ai-app> git commit -m "revived history with show/hide button"
+[main 437d58e] revived history with show/hide button
+ 1 file changed, 4 insertions(+), 3 deletions(-)
+PS C:\Users\sikho\.cursor\my-ai-app> git push origin main
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 2 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 497 bytes | 248.00 KiB/s, done.
+Total 4 (delta 3), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (3/3), completed with 3 local objects.
+To https://github.com/sikhokele-crypto/ai-polisher.git
+   70b2fef..437d58e  main -> main
+PS C:\Users\sikho\.cursor\my-ai-app> git add .
+warning: in the working copy of 'app/page.tsx', LF will be replaced by CRLF the next time Git touches it
+PS C:\Users\sikho\.cursor\my-ai-app> git commit -m "fixed history toggle and formatting"
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+PS C:\Users\sikho\.cursor\my-ai-app> git push origin main
+Everything up-to-date
+PS C:\Users\sikho\.cursor\my-ai-app> 
+PS C:\Users\sikho\.cursor\my-ai-app> git commit -m "final history toggle fix and config update"
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+PS C:\Users\sikho\.cursor\my-ai-app> git push origin main
+Everything up-to-date
+PS C:\Users\sikho\.cursor\my-ai-app> git add .
+warning: in the working copy of 'app/page.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'next.config.ts', LF will be replaced by CRLF the next time Git touches it
+PS C:\Users\sikho\.cursor\my-ai-app> git commit -m "final fixes for history and ui"
+[main 6862c76] final fixes for history and ui
+ 2 files changed, 9 insertions(+), 9 deletions(-)
+PS C:\Users\sikho\.cursor\my-ai-app> git push origin main
+Enumerating objects: 9, done.
+Counting objects: 100% (9/9), done.
+Delta compression using up to 2 threads
+Compressing objects: 100% (5/5), done.
+Writing objects: 100% (5/5), 643 bytes | 21.00 KiB/s, done.
+Total 5 (delta 4), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (4/4), completed with 4 local objects.
+To https://github.com/sikhokele-crypto/ai-polisher.git
+   437d58e..6862c76  main -> main
+PS C:\Users\sikho\.cursor\my-ai-app> git add .
+warning: in the working copy of 'app/page.tsx', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'next.config.ts', LF will be replaced by CRLF the next time Git touches it
+PS C:\Users\sikho\.cursor\my-ai-app> git commit -m "fixed red lines in page and config"
+[main 5a1776f] fixed red lines in page and config
+ 2 files changed, 5 insertions(+), 3 deletions(-)
+PS C:\Users\sikho\.cursor\my-ai-app> git push origin main
+Enumerating objects: 9, done.
+Counting objects: 100% (9/9), done.
+Delta compression using up to 2 threads
+Compressing objects: 100% (5/5), done.
+Writing objects: 100% (5/5), 603 bytes | 201.00 KiB/s, done.
+Total 5 (delta 4), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (4/4), completed with 4 local objects.
+To https://github.com/sikhokele-crypto/ai-polisher.git
+   6862c76..5a1776f  main -> main
+PS C:\Users\sikho\.cursor\my-ai-app> git add .
+warning: in the working copy of 'app/page.tsx', LF will be replaced by CRLF the next time Git touches it
+PS C:\Users\sikho\.cursor\my-ai-app> git commit -m "fixed lines 41, 57, and 75 in page.tsx"
+[main a552f97] fixed lines 41, 57, and 75 in page.tsx
+ 1 file changed, 3 insertions(+), 4 deletions(-)
+PS C:\Users\sikho\.cursor\my-ai-app> git push origin main
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 2 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 558 bytes | 279.00 KiB/s, done.
+Total 4 (delta 3), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (3/3), completed with 3 local objects.
+To https://github.com/sikhokele-crypto/ai-polisher.git
+   5a1776f..a552f97  main -> main
+PS C:\Users\sikho\.cursor\my-ai-app> git add .
+warning: in the working copy of 'app/page.tsx', LF will be replaced by CRLF the next time Git touches it
+PS C:\Users\sikho\.cursor\my-ai-app> git commit -m "final fix for history and result sections"
+[main 8bfe2c4] final fix for history and result sections
+ 1 file changed, 4 insertions(+), 3 deletions(-)
+PS C:\Users\sikho\.cursor\my-ai-app> git push origin main
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 2 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 573 bytes | 286.00 KiB/s, done.
+Total 4 (delta 3), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (3/3), completed with 3 local objects.
+To https://github.com/sikhokele-crypto/ai-polisher.git
+   a552f97..8bfe2c4  main -> main
+PS C:\Users\sikho\.cursor\my-ai-app> git add .
+warning: in the working copy of 'app/page.tsx', LF will be replaced by CRLF the next time Git touches it
+PS C:\Users\sikho\.cursor\my-ai-app> git commit -m "added tone selection and loading states"
+[main e5911d8] added tone selection and loading states
+ 1 file changed, 56 insertions(+), 22 deletions(-)
+PS C:\Users\sikho\.cursor\my-ai-app> git push origin main
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 2 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (4/4), 1.25 KiB | 255.00 KiB/s, done.
+Total 4 (delta 3), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (3/3), completed with 3 local objects.
+To https://github.com/sikhokele-crypto/ai-polisher.git
+   8bfe2c4..e5911d8  main -> main
+PS C:\Users\sikho\.cursor\my-ai-app> git add .
+PS C:\Users\sikho\.cursor\my-ai-app> git commit -m "parking project: prompt polisher core functional"
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+PS C:\Users\sikho\.cursor\my-ai-app> git push origin main
+Everything up-to-date
+PS C:\Users\sikho\.cursor\my-ai-app>
